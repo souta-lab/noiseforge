@@ -2,7 +2,7 @@
 
 # 🔊 NoiseForge
 
-### Realtime, mathematically defined noise generation for Linux — built natively on PipeWire.
+### Realtime, mathematically defined noise generation for Linux, built natively on PipeWire.
 
 ![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=fff)
 ![PipeWire](https://img.shields.io/badge/PipeWire-native-FF6600)
@@ -11,7 +11,7 @@
 
 </div>
 
-> 🎧 NoiseForge does not loop samples. It generates noise **live** from a seeded PRNG and a cascade of IIR shaping filters — white, pink, brown, blue and violet noise at any length, at any sample rate the server negotiates, always reproducible from a seed.
+> 🎧 NoiseForge does not loop samples. It generates noise **live** from a seeded PRNG and a cascade of IIR shaping filters: white, pink, brown, blue and violet noise at any length, at any sample rate the server negotiates, always reproducible from a seed.
 
 ---
 
@@ -65,7 +65,7 @@ a design target restated as if it were a measurement.
 | Custom ±4 | 0.627 dB | 0.012 dB/oct | 3 biquads |
 
 Across 44.1 / 48 / 96 kHz. The provisional targets were ±1.5 dB and
-±0.30 dB/oct, so every colour passes with a wide margin — and the *measured*
+±0.30 dB/oct, so every colour passes with a wide margin, and the *measured*
 error is what `noiseforge status` prints, never a claim.
 
 ### Realtime performance (DESIGN.md section 9.2)
@@ -205,10 +205,10 @@ noiseforge render pink --seconds 600 --wav pink.flac.wav --format i24 --analyze
 TOML, versioned, saved atomically under `$XDG_CONFIG_HOME/noiseforge/`
 (`~/.config/noiseforge/` by default). Four factory presets ship in `presets/`:
 
-* `soft-pink` — the everyday default,
-* `deep-brown` — the full 1/f² tilt,
-* `bright-air` — blue plus violet, wide stereo,
-* `custom-tilt` — the custom alpha path at 1.35.
+* `soft-pink`: the everyday default,
+* `deep-brown`: the full 1/f² tilt,
+* `bright-air`: blue plus violet, wide stereo,
+* `custom-tilt`: the custom alpha path at 1.35.
 
 Copy one into `~/.config/noiseforge/presets/` to use it by name.
 
