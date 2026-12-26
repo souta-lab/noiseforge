@@ -1,4 +1,4 @@
-# NoiseForge — DESIGN.md
+# NoiseForge: DESIGN.md
 
 > **Version:** 設計仕様 v1.0-draft  
 > **更新:** 2026-10-10  
@@ -597,7 +597,7 @@ noiseforge/
 - [pipewire-rs 0.10.1 / tone example](https://docs.rs/crate/pipewire/0.10.1/source/examples/tone.rs)。
 - [rtrb 0.4.0ドキュメント](https://docs.rs/rtrb/0.4.0/rtrb/)（リアルタイム用SPSC）。
 - [eframe 0.36.2ドキュメント](https://docs.rs/eframe/0.36.2/eframe/)。
-- Julius O. Smith, [Spectral Audio Signal Processing — Synthesis of 1/F Noise](https://www.dsprelated.com/freebooks/sasp/Example_Synthesis_1_F_Noise.html)（有限次数IIR近似の性質）。
+- Julius O. Smith, [Spectral Audio Signal Processing, Synthesis of 1/F Noise](https://www.dsprelated.com/freebooks/sasp/Example_Synthesis_1_F_Noise.html)（有限次数IIR近似の性質）。
 
 **注意：このファイルは設計仕様書であり、アプリの実装完了や性能目標達成を意味しない。**
 
@@ -632,7 +632,7 @@ noiseforge/
 DC 利得が 1 に固定されている以上、全体利得は自由ではない。
 利得を自由にすると、フィットが帯域外に巨大な超低域の山を作って
 帯域内精度を買い、その結果 RMS 校正がその山に支配されて
-可聴帯域が極端に小さくなる — 実際に一度そうなったため修正した。
+可聴帯域が極端に小さくなる, 実際に一度そうなったため修正した。
 
 ### (b) Character のシェルフ形状
 
